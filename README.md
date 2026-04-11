@@ -1,6 +1,6 @@
 <!-- BANNIÈRE ANIMÉE -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1A5276&height=200&section=header&text=Alain-Serge+Ngbesso&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack+Developer+%7C+Web+%26+Mobile+%7C+M.Sc.+Software+Engineering&descAlignY=55&descSize=16" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=1A5276&amp;height=200&amp;section=header&amp;text=Alain-Serge+Ngbesso&amp;fontSize=40&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Full-Stack+Developer+%7C+Web+%26+Mobile+%7C+M.Sc.+Software+Engineering&amp;descAlignY=55&amp;descSize=16" />
 </div>
 
 ---
