@@ -1,6 +1,6 @@
 <!-- BANNIÈRE ANIMÉE -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=1A5276&height=200&section=header&text=Alain-Serge%20N'Gbesso&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Web%20%26%20Mobile%20%7C%20M.Sc.%20Software%20Engineering&descAlignY=55&descSize=16" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=1A5276&height=200&section=header&text=Alain-Serge+Ngbesso&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack+Developer+%7C+Web+%26+Mobile+%7C+M.Sc.+Software+Engineering&descAlignY=55&descSize=16" />
 </div>
 
 ---
@@ -9,6 +9,8 @@
 <div align="center">
 
 ### 👋 Bonjour / Hello !
+
+# N'GBESSO N'GBESSO ALAIN-SERGE
 
 🇫🇷 **Étudiant en maîtrise en génie logiciel à l'UQAM**, je suis passionné par le développement d'applications web et mobiles innovantes. Actuellement à la recherche d'un **stage à partir de mai 2026** à Montréal.
 
